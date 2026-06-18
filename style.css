@@ -1,0 +1,206 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#FEFEFE;
+    color:#414144;
+}
+
+/* ENCABEZADO */
+
+header{
+    background:#FEFEFE;
+    padding:20px 70px;
+    border-bottom:1px solid #D1D6E2;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#1C93F7;
+    font-size:35px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#414144;
+}
+
+.dashboard{
+    background:#202021;
+    color:white;
+    border:none;
+    padding:14px 20px;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:90px 70px;
+}
+
+.hero-text{
+    width:50%;
+}
+
+.etiqueta{
+    background:#202021;
+    color:white;
+    padding:8px 16px;
+    border-radius:25px;
+}
+
+.hero-text h1{
+    color:#1C93F7;
+    font-size:80px;
+    margin-top:20px;
+}
+
+.hero-text h2{
+    font-size:45px;
+    margin:20px 0;
+}
+
+.hero-text p{
+    line-height:30px;
+    margin-bottom:30px;
+}
+
+.btn1{
+    background:#1C93F7;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:12px;
+    margin-right:15px;
+}
+
+.btn2{
+    background:white;
+    color:#1C93F7;
+    border:2px solid #1C93F7;
+    padding:15px 25px;
+    border-radius:12px;
+}
+
+/* IMAGEN DEL GUANTE */
+
+.hero-img{
+    background:
+    linear-gradient(
+        135deg,
+        #1C93F7,
+        #5858E2
+    );
+
+    padding:40px;
+    border-radius:30px;
+}
+
+.hero-img img{
+    width:350px;
+}
+
+/* SECCIONES */
+
+section{
+    padding:80px 70px;
+}
+
+.titulo{
+    text-align:center;
+    color:#1C93F7;
+    margin-bottom:40px;
+}
+
+/* TARJETAS */
+
+.cards{
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:25px;
+}
+
+.card{
+    background:#F9F9FA;
+    border:1px solid #D1D6E2;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+}
+
+/* PASOS */
+
+.pasos{
+    display:flex;
+    justify-content:space-around;
+    text-align:center;
+}
+
+.paso h3{
+    width:60px;
+    height:60px;
+    background:#11B782;
+    color:white;
+    border-radius:50%;
+    line-height:60px;
+    margin:auto;
+    margin-bottom:20px;
+}
+
+/* EQUIPO */
+
+.equipo{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.persona{
+    text-align:center;
+}
+
+.persona img{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+/* FOOTER */
+
+footer{
+    background:#202021;
+    color:white;
+    text-align:center;
+    padding:50px;
+}
+
+footer h2{
+    color:#1C93F7;
+    margin-bottom:20px;
+}
+
+
